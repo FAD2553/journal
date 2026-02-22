@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal U AUBEN - Téléchargement</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="icon" href="logo.jpeg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.jpeg" alt="Logo Université Aube Nouvelle">
+                <h1>Journal U AUBEN</h1>
+            </div>
+            <nav>
+                <a href="#accueil">Accueil</a>
+                <a href="#installation">Comment Installer ?</a>
+                <a href="#apropos">À Propos</a>
+                <a href="#contact" class="btn-outline">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Votre université dans votre poche</h2>
+                <p>Restez informé(e) de toutes les actualités, annonces et opportunités boursières à l'Université Aube Nouvelle. Téléchargez au maximum, <strong>la section Bourse vous réserve des surprises !</strong></p>
+                <div class="cta-buttons">
+                    <a href="app-release.apk" class="btn-primary tooltip" download id="download-btn">
+                        <i class="fa-brands fa-android"></i> Télécharger pour Android
+                    </a>
+                    <a href="#" class="btn-secondary disabled">
+                        <i class="fa-brands fa-apple"></i> Bientôt la version iOS dispo
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="phone-mockup">
+                    <img src="logo.jpeg" alt="App Preview" class="mockup-img">
+                    <div class="mockup-text">Journal_U_AUBEN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Instructions Section -->
+    <section id="installation" class="installation">
+        <div class="container">
+            <h2 class="section-title">Guide d'installation Android</h2>
+            <p class="section-subtitle">L'application n'étant pas encore sur le Play Store, voici comment l'installer en toute sécurité.</p>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-download"></i></div>
+                    <h3>1. Télécharger</h3>
+                    <p>Cliquez sur le bouton de téléchargement ci-dessus pour récupérer le fichier <code>app-release.apk</code>.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>2. Autoriser</h3>
+                    <p>Allez dans les paramètres de sécurité de votre téléphone et autorisez l'installation d'applications issues de <strong>sources inconnues</strong>.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h3>3. Installer</h3>
+                    <p>Ouvrez le fichier téléchargé et cliquez sur <strong>Installer</strong>. Vous êtes prêt(e) à découvrir l'application !</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2 class="section-title">Initiative & Vision</h2>
+                <p>Ce projet est une <strong>initiative personnelle de Ousmane KONFE</strong>, étudiant en génie informatique. L'objectif est de digitaliser et faciliter l'accès à l'information pour tous les étudiants de l'Université Aube Nouvelle.</p>
+                <p><em>"C'est un premier pas vers une grande vision, mais qui sait où ça pourrait aller !"</em></p>
+            </div>
+            <div class="about-icon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Ousmane KONFE</h3>
+                <p>Développeur & Étudiant en Génie Informatique</p>
+            </div>
+            <div class="footer-contact">
+                <a href="mailto:ousmanekonfe88@gmail.com" class="contact-link"><i class="fa-solid fa-envelope"></i> ousmanekonfe88@gmail.com</a>
+                <a href="https://wa.me/22607142862" class="contact-link" target="_blank"><i class="fa-brands fa-whatsapp"></i> +226 07 14 28 62</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Journal U AUBEN. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
